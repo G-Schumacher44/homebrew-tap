@@ -3,8 +3,8 @@ class ReviewPantheon < Formula
 
   desc "Fail-closed AI review gate: hunter/verifier twins plus philosopher counsel"
   homepage "https://github.com/G-Schumacher44/review-pantheon"
-  url "https://files.pythonhosted.org/packages/f6/b2/75495ed2c9f817f3186a470bf91ffbe013709d5b40c59340e78460b47f85/review_pantheon-0.5.2.tar.gz"
-  sha256 "4871b7374898f7907a2151ee5d3c53fb14311d160254b084b1edb5cd49ef9ed1"
+  url "https://files.pythonhosted.org/packages/d9/4d/c163d702a14b4fa5ede3a6ec86cf9560faedb9fc289f7efb7b69f91d0539/review_pantheon-0.5.3.tar.gz"
+  sha256 "7d34ba6a7dd4876d2b86bd1177a4006ff5edd688a3f55a5f0fcd57423433a8de"
   license "MIT"
 
   depends_on "python@3.13"
@@ -17,6 +17,6 @@ class ReviewPantheon < Formula
   test do
     # No provider CLI in the test sandbox, so exercise the entry points' own surfaces.
     assert_match "pantheon", shell_output("#{bin}/pantheon --help")
-    assert_match "0.5.2", shell_output("#{libexec}/bin/python -c 'import pantheon; print(pantheon.__version__)'")
+    assert_match "0.5.3", shell_output("#{libexec}/bin/python -c 'import pantheon; print(pantheon.__version__)'")
   end
 end
